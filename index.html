@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Relációk Összefoglaló</title>
+    <style>
+        body { background: #000; color: #fff; font-family: -apple-system, sans-serif; padding: 10px; line-height: 1.4; }
+        .section { border-left: 3px solid #AF52DE; padding-left: 8px; margin-bottom: 20px; }
+        h1 { color: #FF9500; font-size: 20px; text-align: center; border-bottom: 1px solid #333; padding-bottom: 5px; }
+        h2 { color: #5AC8FA; font-size: 17px; margin: 15px 0 5px 0; text-transform: uppercase; }
+        .card { background: #1C1C1E; border-radius: 8px; padding: 10px; margin: 5px 0; font-size: 15px; border: 1px solid #333; }
+        .formula { color: #FF3B30; font-weight: bold; background: #2C2C2E; padding: 4px; border-radius: 4px; display: block; margin: 5px 0; text-align: center; word-break: break-all; }
+        ul { padding-left: 15px; margin: 5px 0; }
+        li { margin-bottom: 8px; }
+        b { color: #FFCC00; }
+        .example { font-style: italic; color: #30D158; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <h1>Relációk</h1>
+
+    <div class="section">
+        <h2>1. Alapfogalmak</h2>
+        <div class="card">
+            <ul>
+                <li><b>Definíció:</b> Az A halmazon értelmezett reláció az A × A szorzat egy részhalmaza.</li>
+                <li><b>Jelölések:</b>
+                    <ul>
+                        <li>Oszthatóság: m | n</li>
+                        <li>Merőlegesség: e ⊥ f</li>
+                        <li>Párhuzamosság: e ∥ f</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2. Reláció tulajdonságai</h2>
+        <div class="card">
+            <ul>
+                <li><b>Reflexív:</b> (a, a) ∈ ρ minden a-ra.</li>
+                <li><b>Szimmetrikus:</b> ha (a, b) ∈ ρ, akkor (b, a) ∈ ρ.</li>
+                <li><b>Antiszimmetrikus:</b> ha (a, b) ∈ ρ és (b, a) ∈ ρ, akkor a = b.</li>
+                <li><b>Tranzitív:</b> ha (a, b) ∈ ρ és (b, c) ∈ ρ, akkor (a, c) ∈ ρ.</li>
+                <li><b>Dichotom:</b> minden a, b párra (a, b) ∈ ρ vagy (b, a) ∈ ρ.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3. Gráfok és Séták</h2>
+        <div class="card">
+            <ul>
+                <li><b>Irányított gráf:</b> (A, ρ) pár, ahol A a pontok, ρ az élek halmaza.</li>
+                <li><b>Hurokél:</b> (a, a) típusú él.</li>
+                <li><b>Séta:</b> Élek sorozata, ahol az él végpontja a következő kezdőpontja.</li>
+                <li><b>Út:</b> Olyan séta, ahol a pontok különbözőek.</li>
+                <li><b>Kör:</b> Olyan zárt út, ahol csak a kezdő- és végpont azonos.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>4. Tranzitív lezárt</h2>
+        <div class="card">
+            <b>Definíció (ρ̂):</b> A legszűkebb tranzitív reláció, amely tartalmazza ρ-t.
+            <span class="formula">ρ̂ = ρ ∪ ρ² ∪ ρ³ ∪ ...</span>
+            <p><b>Tétel:</b> (a, b) ∈ ρ̂ akkor és csak akkor, ha a gráfban létezik séta a-ból b-be.</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>5. Részbenrendezések</h2>
+        <div class="card">
+            <b>Definíció:</b> Olyan reláció, amely <b>reflexív</b>, <b>antiszimmetrikus</b> és <b>tranzitív</b>.
+            <p class="example">Példa: (ℝ, ≤), (ℕ, |), (P(A), ⊆).</p>
+        </div>
+        <div class="card">
+            <b>Fedési reláció:</b> b fedi a-t, ha a ≺ b és nincs köztük harmadik elem.
+            <p><b>Hasse-diagram:</b> Olyan ábra, ahol az elemeket pontok jelölik, és bfedia esetén vonal köti össze őket (b feljebb van).</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>6. Elemtípusok</h2>
+        <div class="card">
+            <ul>
+                <li><b>Maximális:</b> Nincs nála nagyobb elem.</li>
+                <li><b>Minimális:</b> Nincs nála kisebb elem.</li>
+                <li><b>Legnagyobb:</b> Minden elemnél nagyobb (egyedi!).</li>
+                <li><b>Legkisebb:</b> Minden elemnél kisebb (egyedi!).</li>
+            </ul>
+            <p><b>Tétel:</b> Véges részbenrendezett halmazban mindig van maximális és minimális elem.</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>7. Rendezések</h2>
+        <div class="card">
+            <b>Rendezés (Teljes):</b> Olyan részbenrendezés, amely dichotom is (bármely két elem összehasonlítható).
+            <p><b>Lexikografikus szorzat (⊑):</b> Szótárszerű rendezés. (a₁,a₂) ⊑ (b₁,b₂), ha a₁ < b₁ vagy (a₁=b₁ és a₂ ≤ b₂).</p>
+        </div>
+    </div>
+
+    <p style="text-align:center; font-size:10px; color:#666;">Forrás: ILA4 - Relációk (Hartung Ferenc, 2025)</p>
+    <div style="height: 50px;"></div>
+
+</body>
+</html>
